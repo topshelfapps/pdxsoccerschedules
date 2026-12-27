@@ -1,0 +1,19 @@
+[
+{"id": "12701", "day": "Saturday", "date": "02/20/2027", "location": "vs", "opponent": "San Jose Earthquakes", "time": "2:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12702", "day": "Saturday", "date": "02/27/2027", "location": "@", "opponent": "FC Dallas", "time": "5:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12703", "day": "Wednesday", "date": "03/03/2027", "location": "vs", "opponent": "St. Louis CITY SC", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12704", "day": "Saturday", "date": "03/13/2027", "location": "vs", "opponent": "Austin FC", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12705", "day": "Saturday", "date": "03/20/2027", "location": "@", "opponent": "LA Galaxy", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12706", "day": "Saturday", "date": "03/27/2027", "location": "vs", "opponent": "Houston Dynamo FC", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12707", "day": "Saturday", "date": "04/03/2027", "location": "@", "opponent": "Seattle Sounders FC", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12708", "day": "Wednesday", "date": "04/07/2027", "location": "@", "opponent": "Minnesota United FC", "time": "5:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12709", "day": "Sunday", "date": "04/11/2027", "location": "@", "opponent": "San Diego FC", "time": "TBD", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12710", "day": "Saturday", "date": "04/17/2027", "location": "vs", "opponent": "Vancouver Whitecaps FC", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12711", "day": "Wednesday", "date": "04/21/2027", "location": "vs", "opponent": "Colorado Rapids", "time": "7:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12712", "day": "Saturday", "date": "04/24/2027", "location": "@", "opponent": "Real Salt Lake", "time": "6:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12713", "day": "Saturday", "date": "05/01/2027", "location": "@", "opponent": "Sporting Kansas City", "time": "5:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12714", "day": "Saturday", "date": "05/08/2027", "location": "vs", "opponent": "LAFC", "time": "5:00 PM", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12715", "day": "Wednesday", "date": "08/04/2027", "location": "vs", "opponent": "Monterrey", "time": "TBD", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12716", "day": "Saturday", "date": "08/07/2027", "location": "vs", "opponent": "Santos Laguna", "time": "TBD", "tvStations": ["Apple TV"], "score": ""},
+{"id": "12717", "day": "Wednesday", "date": "08/11/2027", "location": "@", "opponent": "Cruz Azul", "time": "TBD", "tvStations": ["Apple TV"], "score": ""}
+]
