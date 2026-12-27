@@ -1,0 +1,36 @@
+{
+  "timbers": [
+    {
+      "name": "2027 Season (Current)",
+      "scheduleFile": "schedules/matchestimbers2027.json",
+      "isCurrent": true
+    },
+    {
+      "name": "2026 Season",
+      "scheduleFile": "schedules/matchestimbers2026.json",
+      "isCurrent": false
+    },
+    {
+      "name": "2025 Season",
+      "scheduleFile": "schedules/matchestimbers2025.json",
+      "isCurrent": false
+    }
+  ],
+  "thorns": [
+    {
+      "name": "2027 Season (Current)",
+      "scheduleFile": "schedules/matchesthorns2027.json",
+      "isCurrent": true
+    },
+    {
+      "name": "2026 Season",
+      "scheduleFile": "schedules/matchesthorns2026.json",
+      "isCurrent": false
+    },
+    {
+      "name": "2025 Season",
+      "scheduleFile": "schedules/matchesthorns2025.json",
+      "isCurrent": false
+    }
+  ]
+}
